@@ -1,6 +1,3 @@
-
-# First Python Program
-
 ## File
 `first.py`
 
