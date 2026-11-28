@@ -12,4 +12,4 @@ total = sub_total + service_charge
 
 # print
 
-print(f"Subtotal: {sub_total} , Total: {total}, Rounded:{ round(total) }")
+print(f"Subtotal: {sub_total} , Total: {round(total, 2)}, Rounded:{ round(total) }")
