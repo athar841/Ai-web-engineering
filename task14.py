@@ -1,0 +1,11 @@
+print(int(1), type(int(1)))  # print the result, and type of value
+print(int(2.8), type(int(2.8)))
+print(int("3"), type(int("3")))
+
+print(float(1), type(float(1)))
+print(float(2.8), type(float(2.8)))
+print(float("3"), type(float("3")))
+print(float("4.2"), type(float("4.2")))
+
+print(str(2), type(str(2)))
+print(str(3.0), type(str(3.0)))
