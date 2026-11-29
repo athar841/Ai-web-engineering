@@ -1,6 +1,6 @@
 line = "I live in Lahore"
 
-new_line = line.replace("Lahore", "karachi")
+new_line = line.replace("Lahore", "Karachi")
 
 print(
     line

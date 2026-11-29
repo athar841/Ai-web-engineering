@@ -1,8 +1,5 @@
-print(
-    "She Said 'Pakistan Zinda Abad'",
-    "\nIts A Holy Day",  # \n
-    "\nC:\\Users\\Ali",  # \n
-    "\nLahore",  # \n
-    "\nKarachi",  # \n
-    "\nName: \t Sara",  # \n and \t
-)
+print('She said "Pakistan Zindabad"')  # \"
+print("It's a holiday today")  # \'
+print("C:\\Users\\Ali")  # \\
+print("Lahore\nKarachi")  # \n
+print("Name:\tSara")  # \t
