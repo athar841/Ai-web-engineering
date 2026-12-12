@@ -1,13 +1,22 @@
-ride_km = int(input("Enter total distance in KM: "))
-hour = int(input("Enter time of ride in 24 hours time: "))
+BASE_FARE = 100
+RATE_PER_KM = 40
+NIGHT_SURCHARGE_RATE = 0.20
 
-if (hour >= 22 and hour <= 23) or hour < 6:
-    adds = 20
+distance_km = float(input("Enter ride distance (km): "))
+ride_hour = int(input("Enter ride hour (0-23): "))
+
+if distance_km < 0 or distance_km == 0:
+    print("Invalid distance.")
+
+elif not 0 <= ride_hour <= 23:
+    print("Invalid ride hour.")
+
 else:
-    adds = 0
+    fare = BASE_FARE + RATE_PER_KM * distance_km
 
-base_fare = 100 + 40 * ride_km
+    if ride_hour >= 22 or ride_hour < 6:
+        fare += fare * NIGHT_SURCHARGE_RATE
 
-fare = base_fare + (base_fare * adds / 100)
-
-print(f"{ride_km}km at hour {hour},  Fare:Rs {fare}")
+    print(f"Distance: {distance_km:g} km")
+    print(f"Ride time: {ride_hour:02d}:00")
+    print(f"Fare: Rs {fare:.2f}")
