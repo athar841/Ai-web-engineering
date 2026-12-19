@@ -3,14 +3,14 @@
 
 def multiple_2(a, b):
     if (
-        isinstance(a, (int, float))
-        and isinstance(b, (int, float))
+        isinstance(a, (int))
+        and isinstance(b, (int))
         or (isinstance(a, str) and isinstance(b, int))
         or (isinstance(a, int) and isinstance(b, str))
     ):
         return a * b
     else:
-        return "Cannot multiply these inputs (e.g., two strings or a string with a decimal)"
+        return "cannot multiply these input"
 
 
 result = multiple_2(21, 32)

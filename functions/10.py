@@ -11,5 +11,4 @@ def calculate_factorial(n):
 
 
 factorial = calculate_factorial(-1)
-
 print(f"Factorial: {factorial}")
