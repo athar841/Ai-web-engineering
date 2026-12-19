@@ -11,4 +11,5 @@ def grade(marks):
         return "F"
 
 
-print(grade(85), grade(72), grade(41))
+if __name__ == "__main__":
+    print(grade(85), grade(72), grade(41))
